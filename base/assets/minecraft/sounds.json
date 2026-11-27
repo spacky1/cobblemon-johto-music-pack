@@ -1,0 +1,23 @@
+{
+	"common/cries/ampharos": {"sounds": [{"name":"common/cries/ampharos", "stream":true}]},
+	"common/cries/articuno": {"sounds": [{"name":"common/cries/articuno", "stream":true}]},
+	"common/cries/chikorita": {"sounds": [{"name":"common/cries/chikorita", "stream":true}]},
+	"common/cries/cyndaquil": {"sounds": [{"name":"common/cries/cyndaquil", "stream":true}]},
+	"common/cries/entei": {"sounds": [{"name":"common/cries/entei", "stream":true}]},
+	"common/cries/farfetchd": {"sounds": [{"name":"common/cries/farfetchd", "stream":true}]},
+	"common/cries/gyarados": {"sounds": [{"name":"common/cries/gyarados", "stream":true}]},
+	"common/cries/hooh": {"sounds": [{"name":"common/cries/hooh", "stream":true}]},
+	"common/cries/lapras": {"sounds": [{"name":"common/cries/lapras", "stream":true}]},
+	"common/cries/latias": {"sounds": [{"name":"common/cries/latias", "stream":true}]},
+	"common/cries/latios": {"sounds": [{"name":"common/cries/latios", "stream":true}]},
+	"common/cries/lugia": {"sounds": [{"name":"common/cries/lugia", "stream":true}]},
+	"common/cries/mewtwo": {"sounds": [{"name":"common/cries/mewtwo", "stream":true}]},
+	"common/cries/miltank": {"sounds": [{"name":"common/cries/miltank", "stream":true}]},
+	"common/cries/moltres": {"sounds": [{"name":"common/cries/moltres", "stream":true}]},
+	"common/cries/raikou": {"sounds": [{"name":"common/cries/raikou", "stream":true}]},
+	"common/cries/snorlax": {"sounds": [{"name":"common/cries/snorlax", "stream":true}]},
+	"common/cries/sudowoodo": {"sounds": [{"name":"common/cries/sudowoodo", "stream":true}]},
+	"common/cries/suicune": {"sounds": [{"name":"common/cries/suicune", "stream":true}]},
+	"common/cries/totodile": {"sounds": [{"name":"common/cries/totodile", "stream":true}]},
+	"common/cries/zapdos": {"sounds": [{"name":"common/cries/zapdos", "stream":true}]}
+}
