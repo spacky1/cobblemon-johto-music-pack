@@ -1,0 +1,11 @@
+name,gb,ds
+1,file=music subsong=2,sseq=GS_R_9_01
+3,file=music subsong=3,sseq=GS_R_9_03
+11,file=music subsong=4,sseq=GS_R_10_11
+26,file=music subsong=77,sseq=GS_R_1_26
+29,file=music subsong=52,sseq=GS_R_1_29
+30,file=music subsong=43,sseq=GS_R_1_30
+34,file=music subsong=53,sseq=GS_R_4_34
+38,file=music subsong=71,sseq=GS_R_6_38
+42,file=music subsong=69,sseq=GS_R_7_42
+47,sseq=GS_P_SAFARI_ROAD,sseq=GS_SAFARI_ROAD

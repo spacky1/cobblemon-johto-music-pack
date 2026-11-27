@@ -1,0 +1,10 @@
+name,gb,ds
+boy1,file=music subsong=55,sseq=GS_EYE_J_SHOUNEN
+boy2,file=music subsong=12,sseq=GS_EYE_K_SHOUNEN
+girl1,file=music subsong=56,sseq=GS_EYE_J_SHOUJO
+girl2,file=music subsong=11,sseq=GS_EYE_K_SHOUJO
+kimonogirl,file=music subsong=39,sseq=GS_EYE_MAIKO
+sage,file=music subsong=59,sseq=GS_EYE_BOUZU
+suspiciousfigure1,file=music subsong=58,sseq=GS_EYE_J_AYASHII
+suspiciousfigure2,file=music subsong=10,sseq=GS_EYE_K_AYASHII
+teamrocket,file=music subsong=57,sseq=GS_EYE_ROCKET

@@ -1,0 +1,15 @@
+name,gb,ds
+azaleatown,file=music subsong=37,sseq=GS_T_HIWADA
+celadoncity,file=music subsong=22,sseq=GS_C_TAMAMUSHI
+ceruleancity,,sseq=GS_C_HANADA
+cherrygrovecity,file=music subsong=38,sseq=GS_C_YOSHINO
+cianwoodcity,,sseq=GS_C_TANBA
+cinnabarisland,,sseq=GS_T_GUREN
+ecruteakcity,file=music subsong=44,sseq=GS_C_ENJU
+goldenrodcity,file=music subsong=61,sseq=GS_C_KOGANE
+lavendertown,file=music subsong=14,sseq=GS_T_CHION
+newbarktown,file=music subsong=60,sseq=GS_T_WAKABA
+pallettown,file=music subsong=28,sseq=GS_T_MASARA
+pewtercity,file=music subsong=21,sseq=GS_C_NIBI
+vermilioncity,file=music subsong=62,sseq=GS_C_KUCHIBA
+violetcity,file=music subsong=45,sseq=GS_C_KIKYOU

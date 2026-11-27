@@ -1,0 +1,20 @@
+name,gb,ds
+call,file=sfx subsong=107,sseq=SE_GS_PHONE0
+caughtmon,file=sfx subsong=3,sseq=ME_POKEGET
+dexfanfare80109,file=sfx subsong=11,sseq=FANFA_3
+pokemontraded,event=dexfanfare80109,event=caughtmon
+elevatorend,file=sfx subsong=40,sseq=SE_DP_PINPON
+right,event=elevatorend,event=elevatorend
+flash,file=sfx subsong=170,
+getbadge,file=sfx subsong=157,sseq=ME_BADGE
+getbp,,sseq=ME_BPGET
+getegg,file=sfx subsong=151,sseq=ME_TAMAGO_GET
+gettm,file=sfx subsong=156,sseq=ME_WAZA
+giftedmon,event=keyitem,sseq=ME_PT_SPECIAL
+hangup,file=sfx subsong=108,sseq=SE_GS_PHONE_OFF
+item,file=sfx subsong=2,sseq=ME_ITEM
+keyitem,file=sfx subsong=146,sseq=ME_KEYITEM
+levelup,file=sfx subsong=145,sseq=ME_LVUP
+pokemonhealed,file=music subsong=13,sseq=ME_ASA
+transaction,file=sfx subsong=35,sseq=SE_DP_REGI
+wrong,file=sfx subsong=26,sseq=SE_DP_BOX03

@@ -1,0 +1,11 @@
+name,gb,ds
+buenaspassword,file=music subsong=96,sseq=GS_AIKOTOBA
+pokeflute,file=music subsong=64,sseq=GS_HUE
+pokemonchannel,file=music subsong=63,sseq=GS_RADIO_JINGLE
+pokemonlullaby,file=music subsong=80,sseq=GS_RADIO_KOMORIUTA
+pokemonmarch,file=music subsong=81,sseq=GS_RADIO_MARCH
+profoakspokemontalk,file=music subsong=29,sseq=GS_OHKIDO_RABO
+route101,,sseq=GS_RADIO_R_101
+route201,,sseq=GS_RADIO_R_201
+transmission,file=music subsong=90,sseq=GS_KAIDENPA
+unown,file=music subsong=75,sseq=GS_RADIO_UNKNOWN

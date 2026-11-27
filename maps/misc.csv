@@ -1,0 +1,15 @@
+name,gb,ds
+anadventurebegins,file=music subsong=84,sseq=GS_STARTING
+bugcatchingcontest,file=music subsong=89,sseq=GS_TAIKAI
+bugcatchingcontestpreparing,file=music subsong=88,sseq=GS_TAIKAIMAE
+cycling,file=music subsong=19,sseq=GS_BICYCLE
+ending,file=music subsong=36,sseq=GS_ENDING
+evolution,file=music subsong=34,sseq=GS_SHINKA
+gameboyprinter,file=music subsong=91,sseq=GS_PHC
+halloffame,file=music subsong=20,sseq=GS_E_DENDOUIRI
+hoohspawn,,sseq=GS_E_HOUOU
+lugiaspawn,,sseq=GS_E_LUGIA
+magnettrain,file=music subsong=5,sseq=GS_E_LINEAR
+surf,file=music subsong=33,sseq=GS_NAMINORI
+theend,file=music subsong=92,sseq=GS_ENDING2
+titlescreen,file=music subsong=104,sseq=GS_POKEMON_THEME

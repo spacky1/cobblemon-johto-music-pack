@@ -1,0 +1,10 @@
+name,gb,ds
+clair,file=music subsong=93,sseq=GS_IBUKI
+ethan,,sseq=GS_E_SUPPORT_M
+eusine,file=music subsong=97,sseq=GS_E_MINAKI
+hurryalong,file=music subsong=78,sseq=GS_E_TSURETEKE1
+hurryalong2,file=music subsong=17,sseq=GS_E_TSURETEKE2
+lyra,,sseq=GS_E_SUPPORT_F
+professoroak,file=music subsong=30,sseq=GS_OHKIDO
+rival,file=music subsong=31,sseq=GS_E_RIVAL1
+rival2,file=music subsong=32,sseq=GS_E_RIVAL2

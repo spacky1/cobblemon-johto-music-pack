@@ -1,0 +1,6 @@
+name,gb,ds
+frontierbrain,,sseq=GS_WINBRAIN
+gymleader,file=music subsong=25,sseq=GS_WIN3
+trainer,file=music subsong=23,sseq=GS_WIN1
+wildpokemon,file=music subsong=24,sseq=GS_WIN2
+wildpokemonshort,file=music subsong=103,sseq=GS_WIN2

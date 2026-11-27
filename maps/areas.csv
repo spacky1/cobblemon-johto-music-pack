@@ -1,0 +1,34 @@
+name,gb,ds
+battlearcade,,sseq=GS_BF_ROULETTE
+battlecastle,,sseq=GS_BF_CASTLE
+battlefactory,,sseq=GS_BF_FACTORY
+battlehall,,sseq=GS_BF_STAGE
+battletower,file=music subsong=99,sseq=GS_BATTLETOWER
+battletowerreceptiondesk,file=music subsong=101,sseq=GS_BATTLETOWER2
+belltower,,sseq=GS_TO_SUZU
+burnedtower,file=music subsong=67,sseq=GS_TO_YAKETA
+dragonsden,file=music subsong=73,sseq=GS_RYUUNOANA
+ecruteakdancetheater,file=music subsong=87,sseq=GS_E_MAIKO_THEME
+elmpokemonlab,file=music subsong=50,sseq=GS_UTSUGI_RABO
+gamecorner,file=music subsong=18,sseq=GS_GAME
+icepath,file=music subsong=51,sseq=GS_D_KOORINONUKE
+mtmoonsquare,file=music subsong=26,sseq=GS_OTSUKIMI_EVENT
+nationalpark,file=music subsong=35,sseq=GS_D_KOUEN
+olivinelighthouse,file=music subsong=68,sseq=GS_TO_TOUDAI
+pokemart,,sseq=GS_FS
+pokemoncenter,file=music subsong=9,sseq=GS_POKESEN
+pokemongym,file=music subsong=27,sseq=GS_GYM
+pokemonleague,file=music subsong=70,sseq=GS_CHAMPROAD
+radiotoweroccupied,file=music subsong=86,sseq=GS_SENKYO
+rocktunnel,file=music subsong=16,sseq=GS_D_IWAYAMA
+ruinsofalph,file=music subsong=85,sseq=GS_D_UNKNOWN_ISEKI
+safarizone,sseq=GS_P_SAFARI_FIELD,sseq=GS_SAFARI_FIELD
+safarizonegate,sseq=GS_P_SAFARI_HOUSE,sseq=GS_SAFARI_HOUSE
+sinjohruins,,sseq=GS_D_SHINTO
+sprouttower,file=music subsong=66,sseq=GS_TO_MADATSUBOMI1
+ssaqua,file=music subsong=54,sseq=GS_KOUSOKUSEN
+teamrockethq,file=music subsong=72,sseq=GS_D_AJITO
+tintower,file=music subsong=65,
+unioncave,file=music subsong=40,sseq=GS_D_CHIKATSUURO
+victoryroad,file=music subsong=79,sseq=GS_D_CHAMPROAD
+viridianforest,file=music subsong=15,sseq=GS_D_TOKIWANOMORI3

@@ -1,0 +1,27 @@
+name,gb,ds
+2ndplace,file=sfx subsong=153,sseq=ME_MUSHITORI2
+bump,file=sfx subsong=37,sseq=SE_DP_WALL_HIT2
+clang,,sseq=GS_KI_GASYAN
+elevatorend,file=sfx subsong=40,sseq=SE_DP_PINPON
+enterdoor,file=sfx subsong=32,sseq=SE_DP_DOOR_OPEN
+equipbicycle,,sseq=SE_DP_JITENSYA
+exitbuilding,file=sfx subsong=36,sseq=SE_DP_KAIDAN2
+faint,file=sfx subsong=43,
+doorreveal,event=faint,event=strength
+fly,file=sfx subsong=25,sseq=SE_DP_FW019
+kinesis,file=sfx subsong=48,sseq=SE_DP_GYURU
+payday,file=sfx subsong=105,sseq=SE_DP_ZUKAN02
+placepuzzlepiecedown,file=sfx subsong=31,
+cut,event=placepuzzlepiecedown,sseq=SE_DP_FW015
+rocksmash,event=placepuzzlepiecedown,sseq=SE_DP_FW088
+pokemonhealed,file=music subsong=13,sseq=ME_ASA
+present,file=sfx subsong=143,sseq=SE_GS_COIN_ATARI
+shiny,file=sfx subsong=95,sseq=SE_DP_REAPOKE
+slotmachinestart,file=sfx subsong=45,sseq=SE_DP_OPEN2
+strength,file=sfx subsong=28,sseq=SE_DP_UG_023
+openfloor,event=strength,event=clang
+trainarrived,file=sfx subsong=186,sseq=SE_GS_LINEAR3
+warpfrom,file=sfx subsong=21,sseq=SE_GS_HERO_SHUKUSHOU
+warpto,file=sfx subsong=20,sseq=SE_DP_TELE2
+escaperope,event=warpto,event=exitbuilding
+slotmachinelose,sound=entity.player.burp,sseq=SE_GS_SLOT02

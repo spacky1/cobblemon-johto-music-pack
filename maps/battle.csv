@@ -1,0 +1,20 @@
+name,gb,ds
+champion,file=music subsong=47,sseq=GS_VS_CHAMP
+entei,,sseq=GS_VS_ENTEI
+frontierbrain,,sseq=GS_BA_BRAIN
+gymleaderjohto,file=music subsong=46,sseq=GS_VS_GYMREADER
+gymleaderkanto,file=music subsong=6,sseq=GS_VS_GYMREADER_KANTO
+hooh,,sseq=GS_VS_HOUOU
+lugia,,sseq=GS_VS_LUGIA
+raikou,,sseq=GS_VS_RAIKOU
+raikouenteisuicune,file=music subsong=100,
+rival,file=music subsong=48,sseq=GS_VS_RIVAL
+suicune,,sseq=GS_VS_SUICUNE
+superancientpokemon,,sseq=GS_VS_KODAI
+teamrocket,file=music subsong=49,sseq=GS_VS_ROCKET
+trainerjohto,file=music subsong=42,sseq=GS_VS_TRAINER
+trainerkanto,file=music subsong=7,sseq=GS_VS_TRAINER_KANTO
+wildpokemonjohto,,sseq=GS_VS_NORAPOKE
+wildpokemonjohtoday,file=music subsong=41,
+wildpokemonjohtonight,file=music subsong=74,
+wildpokemonkanto,file=music subsong=8,sseq=GS_VS_NORAPOKE_KANTO
