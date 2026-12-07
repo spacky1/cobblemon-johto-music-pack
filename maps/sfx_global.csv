@@ -1,7 +1,7 @@
 name,gb,ds
 2ndplace,file=sfx subsong=153,sseq=ME_MUSHITORI2
 bump,file=sfx subsong=37,sseq=SE_DP_WALL_HIT2
-clang,,sseq=GS_KI_GASYAN
+clang,,sseq=SE_GS_KI_GASYAN
 elevatorend,file=sfx subsong=40,sseq=SE_DP_PINPON
 enterdoor,file=sfx subsong=32,sseq=SE_DP_DOOR_OPEN
 equipbicycle,,sseq=SE_DP_JITENSYA

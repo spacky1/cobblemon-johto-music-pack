@@ -1,7 +1,7 @@
 name,gb,ds
 call,file=sfx subsong=107,sseq=SE_GS_PHONE0
 caughtmon,file=sfx subsong=3,sseq=ME_POKEGET
-dexfanfare80109,file=sfx subsong=11,sseq=FANFA_3
+dexfanfare80109,file=sfx subsong=11,
 pokemontraded,event=dexfanfare80109,event=caughtmon
 elevatorend,file=sfx subsong=40,sseq=SE_DP_PINPON
 right,event=elevatorend,event=elevatorend
